@@ -2,14 +2,21 @@
 
 **100% Offline AI Transcription — Your Audio. Your Words. Your Control.**
 
-GrozzWhisper is a local-first Windows desktop application that transcribes audio, video, Zoom/meeting audio, and documents using bundled Whisper AI — **completely offline, with zero cloud uploads and zero subscription fees.**
+GrozzWhisper is a local-first Windows desktop application by **Grozzen Software** that transcribes audio, video, Zoom/meeting audio, and documents locally on your PC — **with zero cloud uploads and zero recurring subscription.**
 
 ---
 
-## Download (Windows 10 / 11 x64)
+## Free Edition vs. GrozzWhisper Pro
+
+- **Free Edition (Included in Windows Installer):** Evaluate core offline transcription (Whisper Tiny / Base), immutable Original & Clean editable layers, Digital PDF extraction, offline search, and local `TXT`, `SRT`, and `VTT` exports at no cost.
+- **GrozzWhisper Pro (Paid One-Time License Key):** Unlocks Whisper Small & higher-accuracy models, Batch Processing & Folder Scanning, **System Audio Loopback (Zoom / Meeting / YouTube recording)**, Speaker Identification (Diarization), Document & Image OCR, all 8 exports (`Word .docx`, `PDF`, `Markdown`, `CSV`, `JSON`), AI Assistant / AI Connections (Ollama, LM Studio, BYOK), and the Video Workspace. *(Official Pro license checkout link coming soon — enter your license key inside the app under **Unlock Pro**.)*
+
+---
+
+## Download Windows Installer (Windows 10 / 11 x64)
 
 - **Latest Release Page:** https://github.com/hellomockiva-cmd/grozzwhisper-releases/releases/latest
-- **Direct Installer (`v0.3.2-live`):** [GrozzWhisper_0.3.2-live_x64-setup.exe](https://github.com/hellomockiva-cmd/grozzwhisper-releases/releases/download/v0.3.2-live/GrozzWhisper_0.3.2-live_x64-setup.exe)
+- **Direct Free Edition Installer (`v0.3.2-live`):** [GrozzWhisper_0.3.2-live_x64-setup.exe](https://github.com/hellomockiva-cmd/grozzwhisper-releases/releases/download/v0.3.2-live/GrozzWhisper_0.3.2-live_x64-setup.exe)
 - **Bundled Offline Speech Model:** Includes `ggml-base.bin` (Multilingual Whisper Base) ready to use right after installation.
 
 ### Verify Download Checksum (`SHA-256`)
@@ -25,22 +32,12 @@ Expected SHA-256 (`v0.3.2-live`):
 
 ### Note on Windows SmartScreen
 
-This direct NSIS installer is currently **unsigned** while the Microsoft Store public release completes Store certification. If Windows Defender SmartScreen displays *"Windows protected your PC"*:
+This direct NSIS installer is currently **unsigned** while Microsoft Store certification completes. If Windows Defender SmartScreen displays *"Windows protected your PC"*:
 
 1. Click **More info**
 2. Click **Run anyway**
 
 *(You can verify the exact SHA-256 checksum against `SHA256SUMS.txt` on the Releases page before running the installer.)*
-
----
-
-## Key Features (`v0.3.2-live`)
-
-- **100% Offline Whisper Transcription:** Audio and video stay strictly on your machine.
-- **Live Transcription (Mic & System/YouTube/Zoom Audio):** Speech preprocessing + Silero VAD gating, `480ms` overlap context, duplicate-prefix cleanup, non-speech hallucination filtering, and stable auto-detected language locking.
-- **Video Theater:** Built-in video player with synchronized scrolling transcript/subtitles.
-- **Zoom & Meeting Conversation View:** Organized speaker/dialogue layout for recorded meetings.
-- **Documents & OCR:** Local PDF text extraction and Windows OCR support, searchable via embedded SQLite FTS5.
 
 ---
 
