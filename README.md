@@ -22,7 +22,7 @@ GrozzWhisper is a local-first Windows desktop application by **Grozzen Software*
 ## Free Edition vs. GrozzWhisper Pro
 
 - **Free Edition (Microsoft Store & Direct Installer):** Core offline transcription (Whisper Tiny / Base), immutable Original & Clean editable layers, Digital PDF extraction, offline search, and local `TXT`, `SRT`, and `VTT` exports at no cost.
-- **GrozzWhisper Pro (Paid One-Time License Key):** Unlocks Whisper Small & higher-accuracy models, Batch Processing & Folder Scanning, **System Audio Loopback (Zoom / Meeting / YouTube recording)**, Speaker Identification (Diarization), Document & Image OCR, all 8 exports (`Word .docx`, `PDF`, `Markdown`, `CSV`, `JSON`), AI Assistant / AI Connections (Ollama, LM Studio, BYOK), and the Video Workspace. *(Official Pro license checkout link coming soon — enter your license key inside the app under **Unlock Pro**.)*
+- **GrozzWhisper Pro (Paid One-Time License Key):** Unlocks Whisper Small & higher-accuracy models, Batch Processing & Folder Scanning, **System Audio Loopback (Zoom / Meeting / YouTube recording)**, Speaker Identification (Diarization), Document & Image OCR, all 8 exports (`Word .docx`, `PDF`, `Markdown`, `CSV`, `JSON`), AI Assistant / AI Connections (Ollama, LM Studio, BYOK), and the Video Workspace. Get the **Founder's Edition ($34.99 · limited to 25 seats)** at https://hellomockiva.gumroad.com/l/grozzwhisper-pro-founders — your offline `VOX1` license key arrives via checkout email within 24 hours and activates inside **Settings → License**.
 
 ---
 
